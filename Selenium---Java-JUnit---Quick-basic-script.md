@@ -6,7 +6,7 @@
 # Record & Play
 This is the most basic and oldest automation technique. It's the easiest one to implement and apply but at the same time the disadvantages are huge, due to its low maintainability, scalability and flexibility when application and amount of test cases grow.
 
-## Practical exercise
+## Practice
 1. Install Firefox 46.0.1 https://ftp.mozilla.org/pub/firefox/releases/46.0.1/
 2. Install Selenium IDE add-on for firefoox https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/
 3. Navigate to https://www.ranorex.com/web-testing-examples/vip/
@@ -24,10 +24,20 @@ This is the most basic and oldest automation technique. It's the easiest one to 
 10. Execute test case by clicking on "Test case"
 11. Test should run fine.
 
- 
+## Observations
+Selenium IDE has 3 elements
+### Command
+This is the action performed over the element (Target) on screen. You can change it and select a different action for the step. Check "Reference" section for documentation (parameters, returns) of each Command available in Selenium IDE.
+### Target
+This is the locator of the element on the screen. Locator is an unique way to identify an element on a HTML document. A selection option will be displayed when selecting a recorded step (e.g. type | id=FirstName | John ) so user could check different ways to identify the element (id, css, xpath, etc).
+*Clicking on "Select" will visually highlight the selected element on the browser. 
+*Clicking on Find will allow user to select an element on screen by clicking on it.
+### Value
+This parameter is the value to interact with the target through the command. The most common use is to perform a type action (e.g. type | id=FirstName | John ) "John" will be the value to enter on "First Name" textfield.
 
-
-
+## Conclusion
+This is a very basic automation technique, so it's highly recommended to avoid it for scalable automation projects.
+Take a look on this article: http://www.cio.com/article/3077286/application-testing/record-playback-automation-its-a-trap.html
 
 
 ## Maven dependencies
